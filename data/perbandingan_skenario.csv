@@ -1,0 +1,4 @@
+Skenario,min_support,min_confidence,Frequent itemset,Itemset ≥2 item,Rules (lift>1),Rata2 support,Rata2 confidence,Rata2 lift,Lift maks,% signifikan,% stabil di 2026,Waktu (dtk)
+Skenario 1,0.0015,0.1,68,54,77,0.0041,0.3469,4.4172,22.4993,94.8052,93.5185,0.019
+Skenario 2,0.002,0.15,59,45,63,0.0043,0.3827,4.3604,22.4993,93.6508,91.3043,0.0099
+Skenario 3,0.005,0.2,30,18,9,0.0097,0.4308,2.4959,4.6616,88.8889,94.1176,0.0092

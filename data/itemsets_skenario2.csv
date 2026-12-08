@@ -1,0 +1,60 @@
+itemset,length,support
+Alat Makan,1,0.05405592230325234
+Botol Minum Stainless,1,0.017799744236684754
+Botol Minum Tritan,1,0.29827532575260085
+Buku & Mainan,1,0.004354888881208309
+Dompet Anak,1,0.03100266132098296
+Kotak Makan Stainless,1,0.021774444406041545
+Kotak Makan Tritan,1,0.13500155531745758
+Paket Set Sekolah,1,0.04887153077800435
+Tas Bekal,1,0.09190198043756265
+Tas Lainnya,1,0.00411295061003007
+Tas Ransel PAUD/TK,1,0.19908063456952269
+Tas Ransel SD/SMP,1,0.19662668924757198
+Tas Trolley & Koper,1,0.03546123803269623
+Tempat Pensil & Alat Tulis,1,0.05733937026924273
+Alat Makan + Botol Minum Tritan,2,0.009988594338644454
+Alat Makan + Kotak Makan Tritan,2,0.010161407389486054
+Alat Makan + Tas Bekal,2,0.005322641965921266
+Alat Makan + Tas Ransel PAUD/TK,2,0.003456261016831991
+Alat Makan + Tas Ransel SD/SMP,2,0.0021083192202675147
+Alat Makan + Tempat Pensil & Alat Tulis,2,0.002661320982960633
+Botol Minum Tritan + Kotak Makan Stainless,2,0.002661320982960633
+Botol Minum Tritan + Kotak Makan Tritan,2,0.03591055196488439
+Botol Minum Tritan + Tas Bekal,2,0.016970241592645076
+Botol Minum Tritan + Tas Ransel PAUD/TK,2,0.025645456744893373
+Botol Minum Tritan + Tas Ransel SD/SMP,2,0.017384992914664915
+Botol Minum Tritan + Tas Trolley & Koper,2,0.002315694881277434
+Botol Minum Tritan + Tempat Pensil & Alat Tulis,2,0.009850343897971174
+Kotak Makan Stainless + Tas Bekal,2,0.002039193999930875
+Kotak Makan Tritan + Tas Bekal,2,0.020910379151833546
+Kotak Makan Tritan + Tas Ransel PAUD/TK,2,0.012235163999585248
+Kotak Makan Tritan + Tas Ransel SD/SMP,2,0.00760377423703038
+Kotak Makan Tritan + Tempat Pensil & Alat Tulis,2,0.004596827152386548
+Paket Set Sekolah + Tas Ransel PAUD/TK,2,0.0021774444406041545
+Tas Bekal + Tas Ransel PAUD/TK,2,0.009089966474268137
+Tas Bekal + Tas Ransel SD/SMP,2,0.012891853592783328
+Tas Bekal + Tas Trolley & Koper,2,0.0022811322711091143
+Tas Bekal + Tempat Pensil & Alat Tulis,2,0.004251201050703349
+Tas Ransel PAUD/TK + Tas Ransel SD/SMP,2,0.006394082881139184
+Tas Ransel PAUD/TK + Tempat Pensil & Alat Tulis,2,0.004804202813396468
+Tas Ransel SD/SMP + Tempat Pensil & Alat Tulis,2,0.008640652542079979
+Alat Makan + Botol Minum Tritan + Kotak Makan Tritan,3,0.005322641965921266
+Alat Makan + Botol Minum Tritan + Tas Bekal,3,0.002799571423633913
+Alat Makan + Botol Minum Tritan + Tas Ransel PAUD/TK,3,0.002039193999930875
+Alat Makan + Kotak Makan Tritan + Tas Bekal,3,0.003594511457505271
+Botol Minum Tritan + Kotak Makan Tritan + Tas Bekal,3,0.010679846542010853
+Botol Minum Tritan + Kotak Makan Tritan + Tas Ransel PAUD/TK,3,0.00777658728787198
+Botol Minum Tritan + Kotak Makan Tritan + Tas Ransel SD/SMP,3,0.004769640203228148
+Botol Minum Tritan + Kotak Makan Tritan + Tempat Pensil & Alat Tulis,3,0.002799571423633913
+Botol Minum Tritan + Tas Bekal + Tas Ransel PAUD/TK,3,0.003456261016831991
+Botol Minum Tritan + Tas Bekal + Tas Ransel SD/SMP,3,0.004665952372723188
+Botol Minum Tritan + Tas Bekal + Tempat Pensil & Alat Tulis,3,0.0021774444406041545
+Botol Minum Tritan + Tas Ransel PAUD/TK + Tempat Pensil & Alat Tulis,3,0.0021083192202675147
+Botol Minum Tritan + Tas Ransel SD/SMP + Tempat Pensil & Alat Tulis,3,0.003110634915148792
+Kotak Makan Tritan + Tas Bekal + Tas Ransel PAUD/TK,3,0.00390557494902015
+Kotak Makan Tritan + Tas Bekal + Tas Ransel SD/SMP,3,0.00397470016935679
+Kotak Makan Tritan + Tas Bekal + Tempat Pensil & Alat Tulis,3,0.002039193999930875
+Alat Makan + Botol Minum Tritan + Kotak Makan Tritan + Tas Bekal,4,0.0022811322711091143
+Botol Minum Tritan + Kotak Makan Tritan + Tas Bekal + Tas Ransel PAUD/TK,4,0.002695883593128953
+Botol Minum Tritan + Kotak Makan Tritan + Tas Bekal + Tas Ransel SD/SMP,4,0.0029032592541388728

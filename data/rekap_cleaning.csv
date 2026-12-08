@@ -1,0 +1,6 @@
+Tahap,Alasan,Sisa baris,Sisa Order ID,Baris dihapus,Order dihapus
+0. Data mentah (tanpa baris metadata),"Baris indeks ke-0 berisi deskripsi kolom, bukan transaksi",46628,36129,0,0
+1. Filter Order Status = Selesai,"Buang Dibatalkan, Dikirim, Perlu dikirim",38299,29421,8329,6708
+2. Buang item batal/retur,Item tidak jadi dibeli walau pesanan Selesai,37892,29148,407,273
+3. Buang item bubble wrap,"Jasa pengemasan, bukan produk",37701,29070,191,78
+4. Buang produk non-perlengkapan anak,"Di luar ruang lingkup (deodoran, pakaian dewasa, snack, dll.)",37551,28933,150,137

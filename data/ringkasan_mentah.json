@@ -1,0 +1,52 @@
+{
+ "dimensi_mentah": [
+  46629,
+  65
+ ],
+ "baris_transaksi": 46628,
+ "order_unik": 36129,
+ "periode": [
+  "2023-04-24 01:06:19",
+  "2026-10-09 06:14:47"
+ ],
+ "status": {
+  "Selesai": 38299,
+  "Dibatalkan": 8149,
+  "Dikirim": 174,
+  "Perlu dikirim": 6
+ },
+ "return_type": {
+  "nan": 37876,
+  "Cancel": 8205,
+  "Return/Refund": 547
+ },
+ "purchase_channel": {
+  "TikTok": 45432,
+  "Tokopedia": 1196
+ },
+ "order_channel": {
+  "LIVE": 27750,
+  "Product cards": 11453,
+  "Videos": 7425
+ },
+ "product_category_top15": {
+  "Botol Air": 12174,
+  "Tas & Koper": 10868,
+  "Kotak Bekal": 6185,
+  "Tas Ransel": 5011,
+  "Tas Bekal": 3533,
+  "Set Alat Makan": 3331,
+  "Koper": 1612,
+  "Alat Tulis & Koreksi": 1334,
+  "Perlengkapan Sekolah & Pendidikan": 805,
+  "Tas Tangan": 575,
+  "Tas Laptop": 259,
+  "Ransel": 251,
+  "Botol Air Panas": 124,
+  "Botol Air Olahraga": 92,
+  "Tas Selempang & Bahu": 80
+ },
+ "n_product_category": 70,
+ "n_product_name": 371,
+ "bubble_wrap": 366
+}

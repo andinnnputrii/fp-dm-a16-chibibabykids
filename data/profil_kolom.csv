@@ -1,0 +1,66 @@
+kolom,non_null,missing,missing_%,unique
+Checked Marked by,0,46628,100.0,0
+Tokopedia Invoice Number,0,46628,100.0,0
+Seller Note,47,46581,99.9,30
+Zipcode,1200,45428,97.43,1
+Buyer Message,1990,44638,95.73,1263
+Payment platform discount,4147,42481,91.11,1144
+Cancelled Time,8149,38479,82.52,5671
+Cancel By,8205,38423,82.4,4
+Cancel Reason,8205,38423,82.4,28
+Order Refund Amount,8495,38133,81.78,2884
+Cancelation/Return Type,8752,37876,81.23,2
+Seller SKU,12149,34479,73.94,1307
+Additional address information,29419,17209,36.91,125
+Handling Fee,30467,16161,34.66,4001
+Creator Handle,34852,11776,25.26,296
+Delivered Time,38355,8273,17.74,28877
+Paid Time,38945,7683,16.48,29562
+Shipped Time,40829,5799,12.44,7175
+RTS Time,41451,5177,11.1,31236
+Shipping Provider Name,41466,5162,11.07,6
+Tracking ID,41467,5161,11.07,32040
+Checked Status,43685,2943,6.31,1
+Package ID,43685,2943,6.31,33897
+Buyer Username,45160,1468,3.15,25565
+Payment Method,46621,7,0.02,31
+Order ID,46628,0,0.0,36129
+Quantity,46628,0,0.0,10
+Order Substatus,46628,0,0.0,5
+Sku Quantity of return,46628,0,0.0,8
+Normal or Pre-order,46626,2,0.0,1
+SKU ID,46628,0,0.0,3634
+Product Name,46628,0,0.0,371
+Order Status,46628,0,0.0,4
+Created Time,46628,0,0.0,36105
+Shipping Insurance,46628,0,0.0,318
+Item Insurance,46628,0,0.0,43
+Order Amount,46628,0,0.0,13826
+Distance Shipping Fee,46628,0,0.0,1
+Shipping Fee Platform Discount,46628,0,0.0,399
+Distance Fee,46628,0,0.0,1
+Buyer Service Fee,46628,0,0.0,2390
+Shipping Fee Seller Discount,46628,0,0.0,142
+Original Shipping Fee,46628,0,0.0,581
+SKU Unit Original Price,46628,0,0.0,157
+SKU Subtotal Before Discount,46628,0,0.0,222
+SKU Platform Discount,46628,0,0.0,7081
+SKU Seller Discount,46628,0,0.0,6333
+SKU Subtotal After Discount,46628,0,0.0,12529
+Shipping Fee After Discount,46628,0,0.0,521
+Variation,46628,0,0.0,2117
+Province,46628,0,0.0,89
+Phone #,46628,0,0.0,4397
+Country,46628,0,0.0,6
+Warehouse Name,46628,0,0.0,1
+Fulfillment Type,46628,0,0.0,1
+Delivery Option,46628,0,0.0,5
+Recipient,46628,0,0.0,14632
+Product Category,46628,0,0.0,70
+Weight(kg),46628,0,0.0,55
+Villages,46628,0,0.0,34
+Detail Address,46628,0,0.0,181
+Districts,46628,0,0.0,26
+Regency and City,46628,0,0.0,1355
+Purchase Channel,46628,0,0.0,2
+Order Channel,46628,0,0.0,3
